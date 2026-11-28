@@ -37,21 +37,23 @@ nav:
 theme:
   name: material
   language: en
+  favicon: images/skunk.svg
+  logo: images/skunk.svg
+  # New visitors start in dark mode; the light-mode toggle remains available.
+  # No media queries: the palette is determined by order rather than OS setting.
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: green
-      accent: deep orange
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
+    - scheme: slate
       primary: green
       accent: orange
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
+    - scheme: default
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
   features:
     - navigation.tabs
     - navigation.sections

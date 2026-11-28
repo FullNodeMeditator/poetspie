@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">PoetsPie skunk</title>
+<desc id="desc">A friendly black skunk with a curled, white-striped tail against a plum-colored background.</desc>
+<rect width="128" height="128" rx="28" fill="#58364a"/>
+<!-- An upturned, plush tail -->
+<path d="M47 87 C30 84 17 67 15 48 C13 30 24 16 39 20 C50 23 52 38 49 51 C46 64 51 68 59 72 L68 87 Z"
+      fill="#17181b" stroke="#100f13" stroke-width="3" stroke-linejoin="round"/>
+<path d="M36 27 C23 30 23 47 32 59 C37 68 45 74 54 78"
+      fill="none" stroke="#fffbf4" stroke-width="10" stroke-linecap="round"/>
+<!-- Body and white dorsal marking -->
+<path d="M42 87 C44 72 57 62 76 63 C91 64 102 75 102 90 L109 103 C110 108 103 111 97 108 L88 104 L62 104 L51 109 C46 111 40 107 43 102 Z"
+      fill="#191a1e"/>
+<path d="M56 68 C67 60 78 62 89 74 C81 73 71 76 65 84 C60 88 54 89 48 88 C50 79 52 73 56 68 Z"
+      fill="#fffdf5"/>
+<!-- Neck, little ears and face -->
+<path d="M83 72 C81 58 89 48 101 47 L106 37 L113 43 L118 37 L124 45 L119 58 C125 64 124 77 118 84 C113 92 101 94 92 86 Z"
+      fill="#17181b"/>
+<path d="M97 57 C97 52 99 46 105 43 L109 51" fill="#eea7b7"/>
+<path d="M115 53 L118 46 L121 51" fill="#eea7b7"/>
+<!-- Forehead blaze -->
+<path d="M94 55 C101 53 105 60 106 69 C105 76 102 82 98 85"
+      fill="none" stroke="#fffdf5" stroke-width="9" stroke-linecap="round"/>
+<circle cx="115" cy="66" r="3.1" fill="#fffdf5"/>
+<circle cx="115.5" cy="65.6" r="1.4" fill="#0d0e0e"/>
+<ellipse cx="123" cy="78" rx="4.3" ry="3.5" fill="#e89ab0"/>
+<!-- Small feet -->
+<path d="M59 103 L57 113 M84 102 L84 113" stroke="#191a1e" stroke-width="9" stroke-linecap="round"/>
+</svg>
