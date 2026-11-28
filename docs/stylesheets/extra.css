@@ -1,0 +1,60 @@
+/* PoetsPie — quiet, spacious styling for reading poetry. */
+:root {
+  --poem-ink: #242720;
+  --poem-muted: #59645b;
+  --poem-line: #dedcd0;
+  --md-primary-fg-color: #294d41;
+  --md-primary-fg-color--light: #436b5a;
+  --md-primary-fg-color--dark: #193b30;
+  --md-accent-fg-color: #965337;
+  --md-default-bg-color: #fbf9f3;
+  --md-default-fg-color: #242720;
+  --md-typeset-a-color: #8a4a30;
+}
+[data-md-color-scheme="slate"] {
+  --poem-ink: #f1eee4;
+  --poem-muted: #c5cfc4;
+  --poem-line: #45564a;
+  --md-primary-fg-color: #25483b;
+  --md-accent-fg-color: #e1ad89;
+  --md-default-bg-color: #1b221d;
+  --md-default-fg-color: #f1eee4;
+  --md-typeset-a-color: #e3aa87;
+}
+body { background: var(--md-default-bg-color); }
+.md-header, .md-tabs { box-shadow: none; }
+.md-content__inner { max-width: 51rem; padding-bottom: 4rem; }
+.md-typeset { color: var(--poem-ink); font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif; font-size: .91rem; line-height: 1.9; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { color: var(--poem-ink); font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif; font-weight: 500; letter-spacing: -.025em; }
+.md-typeset h1 { font-size: clamp(2.25rem,5vw,3.4rem); line-height: 1.16; }
+.md-typeset h2 { font-size: 1.7rem; }
+.md-typeset a { text-underline-offset: .15em; }
+.md-typeset a:focus-visible, .poetry-button:focus-visible, .md-nav__link:focus-visible { outline: 3px solid #b98863; outline-offset: 3px; }
+.md-typeset hr { border-color: var(--poem-line); }
+.poetry-hero { position: relative; isolation: isolate; overflow: hidden; padding: clamp(1.6rem,5vw,3.7rem); margin: .4rem 0 2.8rem; border: 1px solid #ded9c8; border-radius: 1rem; background: linear-gradient(120deg,#edeadd,#faf6ec 80%); }
+.poetry-hero::after { content: '”'; position: absolute; right: 1rem; top: -1rem; z-index:-1; font: 15rem/.9 Georgia,serif; opacity: .09; }
+.poetry-hero h1 { max-width: 11ch; margin: 0; font-size: clamp(2.7rem,6vw,4.4rem); }
+.poetry-eyebrow { color: #4d6655; font: 700 .65rem/1.5 system-ui,sans-serif; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 1.3rem; }
+.poetry-lead { max-width: 29rem; color: #334a3d; font-size: 1.13rem; line-height: 1.75; }
+.poetry-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.8rem 0 0; }
+.md-typeset .poetry-button { display: inline-block; padding: .7rem 1.2rem; color: white; background: #294d41; border: 1px solid #294d41; border-radius: .35rem; font: 650 .79rem/1.4 system-ui,sans-serif; text-decoration: none; }
+.md-typeset .poetry-button:hover { color: white; background:#193b30; }
+.md-typeset .poetry-button--secondary { color: #294d41; background: transparent; }
+.md-typeset .poetry-button--secondary:hover { color: #193b30; background: #e1e7db; }
+.poetry-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin: 1.4rem 0 3rem; }
+.poetry-card { min-width: 0; padding: 1.2rem; border: 1px solid var(--poem-line); border-radius: .55rem; background: var(--md-default-bg-color); }
+.poetry-card small { color: var(--poem-muted); display: block; font: 700 .67rem/1.5 system-ui,sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.poetry-card h3 { font-size: 1.38rem; line-height: 1.2; margin: .5rem 0; }
+.poetry-card p { font-size: .87rem; line-height: 1.6; margin: .55rem 0 1rem; }
+.poetry-card a { font: 650 .78rem/1.4 system-ui,sans-serif; }
+.poetry-signoff { margin: 2rem 0; padding-top: 1.2rem; border-top: 1px solid var(--poem-line); font-style: italic; color: var(--poem-muted); }
+.poetry-art { max-width: min(100%,18rem); height: auto; border-radius: .45rem; }
+.md-typeset [id^="the-"] + p { max-width: 55ch; }
+.md-typeset ul li { margin-bottom: .45rem; }
+.md-typeset > p { max-width: 63ch; }
+@media(max-width:750px) { .poetry-grid { grid-template-columns: 1fr; } .poetry-hero { padding: 1.5rem; } .md-content__inner { padding-bottom: 2rem; } }
+[data-md-color-scheme="slate"] .poetry-hero { background: linear-gradient(120deg,#25352c,#202a24); border-color: #485b4c; }
+[data-md-color-scheme="slate"] .poetry-eyebrow, [data-md-color-scheme="slate"] .poetry-lead { color: #d3e1d3; }
+[data-md-color-scheme="slate"] .md-typeset .poetry-button--secondary { color: #e0e9dd; border-color: #aec3ae; }
+[data-md-color-scheme="slate"] .md-typeset .poetry-button--secondary:hover { color: white; background: #3c5445; }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition-duration:0s !important; } }
