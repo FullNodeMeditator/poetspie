@@ -1,5 +1,5 @@
 site_name: PoetsPie
-site_description: A small archive of peculiar, tender and funny poems by Burt Beansgood.
+site_description: An unusual little poetry archive by Burt Beansgood. Strange, funny, and tender poems about ordinary life.
 site_author: Burt Beansgood
 site_url: https://fullnodemeditator.github.io/poetspie/
 docs_dir: docs
@@ -7,6 +7,7 @@ site_dir: site
 nav:
   - Home: index.md
   - All poems: poems.md
+  - About the poet: about.md
   - The Basement Period:
       - "A Little Bench for Each Artist": poetry/basement-period/a-little-bench-for-each-artist.md
       - "Baby Hiccups": poetry/basement-period/baby-hiccups.md
@@ -58,6 +59,7 @@ theme:
     - search.highlight
     - search.suggest
     - content.tooltips
+copyright: 'PoetsPie · Poems by Burt Beansgood'
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:
